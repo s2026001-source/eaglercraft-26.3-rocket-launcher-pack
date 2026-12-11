@@ -1,18 +1,133 @@
 {
-  "parent": "minecraft:item/handheld",
+  "credit": "3D Military Rocket Launcher for Eaglercraft 26.3",
   "textures": {
-    "layer0": "minecraft:item/rocket_launcher"
+    "0": "minecraft:item/rocket_launcher",
+    "particle": "minecraft:item/rocket_launcher"
   },
+  "elements": [
+    {
+      "name": "main_tube",
+      "from": [ 6.2, 6.2, -4.0 ],
+      "to": [ 9.8, 9.8, 22.0 ],
+      "faces": {
+        "north": { "uv": [ 12, 2, 14, 4 ], "texture": "#0" },
+        "east":  { "uv": [ 4, 8, 12, 10 ], "texture": "#0" },
+        "south": { "uv": [ 1, 13, 3, 15 ], "texture": "#0" },
+        "west":  { "uv": [ 4, 8, 12, 10 ], "texture": "#0" },
+        "up":    { "uv": [ 4, 8, 12, 10 ], "texture": "#0" },
+        "down":  { "uv": [ 4, 8, 12, 10 ], "texture": "#0" }
+      }
+    },
+    {
+      "name": "muzzle_ring",
+      "from": [ 5.8, 5.8, -5.5 ],
+      "to": [ 10.2, 10.2, -3.5 ],
+      "faces": {
+        "north": { "uv": [ 12, 1, 14, 3 ], "texture": "#0" },
+        "east":  { "uv": [ 11, 2, 13, 4 ], "texture": "#0" },
+        "south": { "uv": [ 11, 2, 13, 4 ], "texture": "#0" },
+        "west":  { "uv": [ 11, 2, 13, 4 ], "texture": "#0" },
+        "up":    { "uv": [ 11, 2, 13, 4 ], "texture": "#0" },
+        "down":  { "uv": [ 11, 2, 13, 4 ], "texture": "#0" }
+      }
+    },
+    {
+      "name": "warhead",
+      "from": [ 6.7, 6.7, -7.5 ],
+      "to": [ 9.3, 9.3, -5.0 ],
+      "faces": {
+        "north": { "uv": [ 12, 2, 14, 3 ], "texture": "#0" },
+        "east":  { "uv": [ 12, 2, 14, 3 ], "texture": "#0" },
+        "south": { "uv": [ 12, 2, 14, 3 ], "texture": "#0" },
+        "west":  { "uv": [ 12, 2, 14, 3 ], "texture": "#0" },
+        "up":    { "uv": [ 12, 2, 14, 3 ], "texture": "#0" },
+        "down":  { "uv": [ 12, 2, 14, 3 ], "texture": "#0" }
+      }
+    },
+    {
+      "name": "rear_exhaust",
+      "from": [ 5.8, 5.8, 21.5 ],
+      "to": [ 10.2, 10.2, 23.5 ],
+      "faces": {
+        "north": { "uv": [ 1, 13, 3, 15 ], "texture": "#0" },
+        "east":  { "uv": [ 1, 13, 3, 15 ], "texture": "#0" },
+        "south": { "uv": [ 1, 13, 3, 15 ], "texture": "#0" },
+        "west":  { "uv": [ 1, 13, 3, 15 ], "texture": "#0" },
+        "up":    { "uv": [ 1, 13, 3, 15 ], "texture": "#0" },
+        "down":  { "uv": [ 1, 13, 3, 15 ], "texture": "#0" }
+      }
+    },
+    {
+      "name": "scope_mount",
+      "from": [ 7.3, 9.8, 3.0 ],
+      "to": [ 8.7, 11.2, 6.0 ],
+      "faces": {
+        "north": { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "east":  { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "south": { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "west":  { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "up":    { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "down":  { "uv": [ 6, 4, 8, 6 ], "texture": "#0" }
+      }
+    },
+    {
+      "name": "scope_tube",
+      "from": [ 6.8, 11.0, 1.5 ],
+      "to": [ 9.2, 13.0, 7.5 ],
+      "faces": {
+        "north": { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "east":  { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "south": { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "west":  { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "up":    { "uv": [ 6, 4, 8, 6 ], "texture": "#0" },
+        "down":  { "uv": [ 6, 4, 8, 6 ], "texture": "#0" }
+      }
+    },
+    {
+      "name": "grip",
+      "from": [ 7.1, 2.5, 5.0 ],
+      "to": [ 8.9, 6.2, 7.2 ],
+      "rotation": { "angle": 22.5, "axis": "x", "origin": [ 8.0, 6.2, 6.0 ] },
+      "faces": {
+        "north": { "uv": [ 8, 9, 10, 11 ], "texture": "#0" },
+        "east":  { "uv": [ 8, 9, 10, 11 ], "texture": "#0" },
+        "south": { "uv": [ 8, 9, 10, 11 ], "texture": "#0" },
+        "west":  { "uv": [ 8, 9, 10, 11 ], "texture": "#0" },
+        "up":    { "uv": [ 8, 9, 10, 11 ], "texture": "#0" },
+        "down":  { "uv": [ 8, 9, 10, 11 ], "texture": "#0" }
+      }
+    }
+  ],
   "display": {
     "thirdperson_righthand": {
-      "rotation": [ 0, -90, 45 ],
-      "translation": [ 0, 4.0, 2.5 ],
-      "scale": [ 1.7, 1.7, 0.85 ]
+      "rotation": [ 0, 0, 0 ],
+      "translation": [ 0, 4.5, 1.0 ],
+      "scale": [ 1.1, 1.1, 1.1 ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [ 0, 0, 0 ],
+      "translation": [ 0, 4.5, 1.0 ],
+      "scale": [ 1.1, 1.1, 1.1 ]
     },
     "firstperson_righthand": {
-      "rotation": [ 0, -90, 35 ],
-      "translation": [ 1.13, 3.2, 1.13 ],
-      "scale": [ 1.5, 1.5, 0.75 ]
+      "rotation": [ 2, 5, 0 ],
+      "translation": [ -2.5, 4.5, 1.0 ],
+      "scale": [ 1.0, 1.0, 1.0 ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [ 2, -5, 0 ],
+      "translation": [ -2.5, 4.5, 1.0 ],
+      "scale": [ 1.0, 1.0, 1.0 ]
+    },
+    "gui": {
+      "rotation": [ 30, 225, 0 ],
+      "translation": [ 1.0, -0.5, 0 ],
+      "scale": [ 0.65, 0.65, 0.65 ]
+    },
+    "ground": {
+      "rotation": [ 0, 0, 0 ],
+      "translation": [ 0, 3.0, 0 ],
+      "scale": [ 0.6, 0.6, 0.6 ]
     }
   }
 }
